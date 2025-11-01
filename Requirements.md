@@ -3,6 +3,8 @@ An open-source learning app that enables productive learning, has no ads, and su
 
 ## 1.0 Functional Requirements
 
+- Name: OpenStudy
+
 - **Flashcards / Learning Cards**
   - Various learning modes:
     - Browse through cards
